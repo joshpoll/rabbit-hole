@@ -24,7 +24,7 @@ export const BUILT_IN_ARTICLES = {
     sourcePaper: "Time Bounds for Selection",
     sourceYear: "1973",
     status: "published",
-    externalUrl: null, // not yet uploaded — intentional broken link
+    externalUrl: "https://joshmpollock.com/median-of-medians/",
     tags: ["selection", "divide and conquer", "linear time"],
     dependsOn: [],
     dependedOnBy: ["st-bottleneck"],
