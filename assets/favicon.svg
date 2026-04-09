@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Rabbit body descending into hole -->
+  <ellipse cx="32" cy="52" rx="18" ry="6" fill="#2c2c2c" opacity="0.15"/>
+  <!-- Rabbit body -->
+  <ellipse cx="32" cy="40" rx="10" ry="13" fill="#2c2c2c"/>
+  <!-- Rabbit head -->
+  <ellipse cx="32" cy="24" rx="8" ry="8" fill="#2c2c2c"/>
+  <!-- Ears -->
+  <ellipse cx="26" cy="10" rx="3" ry="8" fill="#2c2c2c"/>
+  <ellipse cx="38" cy="10" rx="3" ry="8" fill="#2c2c2c"/>
+  <!-- Inner ears -->
+  <ellipse cx="26" cy="10" rx="1.5" ry="5.5" fill="#c4841d" opacity="0.6"/>
+  <ellipse cx="38" cy="10" rx="1.5" ry="5.5" fill="#c4841d" opacity="0.6"/>
+  <!-- Tail -->
+  <circle cx="42" cy="38" r="4" fill="#faf8f5" stroke="#2c2c2c" stroke-width="1"/>
+</svg>
